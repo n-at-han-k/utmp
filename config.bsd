@@ -7,8 +7,8 @@ PREFIX = /usr/local
 MANPREFIX = ${PREFIX}/share/man
 
 # flags
-CPPFLAGS += -DVERSION=\"${VERSION}\" -D_XOPEN_SOURCE=600
-LDLIBS   += -lutil
+CPPFLAGS = -DVERSION=\"${VERSION}\" -D_XOPEN_SOURCE=600
+LDLIBS   = -lutil
 
 # Objects
 
